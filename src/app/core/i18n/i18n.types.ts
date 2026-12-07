@@ -79,6 +79,7 @@ export interface Dict {
   navSpecialities: string;
   navTeam: string;
   navContact: string;
+  navOpenSource: string;
   menuOpenAria: string;
   menuCloseAria: string;
 
@@ -165,6 +166,16 @@ export interface Dict {
   teamSelectAria: string;
   carouselSlideAria: string;
   founders: FounderEntry[];
+
+  // Open Source Section
+  openSourceKicker: string;
+  openSourceTitle: string;
+  openSourceLead: string;
+  openSourcePoints: string[];
+  openSourceReposLabel: string;
+  openSourceCta: string;
+  openSourceCtaAria: string;
+  openSourceNote: string;
 
   // Contact Section
   contactKicker: string;

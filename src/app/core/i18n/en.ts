@@ -22,6 +22,7 @@ export const EN: Dict = {
   navSpecialities: "Specialities",
   navTeam: "Team",
   navContact: "Contact",
+  navOpenSource: "Open Source",
   menuOpenAria: "Open navigation menu",
   menuCloseAria: "Close navigation menu",
 
@@ -349,7 +350,7 @@ export const EN: Dict = {
   founders: [
     {
       name: "Adrian Kulik",
-      role: "Fullstack & AI Engineer · Co-Founder",
+      role: "Fullstack & AI Engineer",
       bio: "An environmental engineer by training and an AI engineer by choice. My adventure with code began in 2019 with three.js and generative art, which led to building my own augmented reality (AR) solutions. Today I focus on artificial intelligence and machine learning, connecting technology with solving real problems – as shown by winning the 11th edition of the CASSINI hackathon. Beyond coding I contribute to open source, play games, make music and take photos.",
       tags: [
         "Fullstack development",
@@ -365,7 +366,7 @@ export const EN: Dict = {
     },
     {
       name: "Leszek Michalak",
-      role: "Lead Data Engineer · Co-Founder",
+      role: "Lead Data Engineer",
       bio: "Master of Administration from the University of Wrocław. Professionally I work as a data engineer at a large FMCG company. Besides managing databases I specialise in anomaly detection, data quality control and process automation. In the Viadrus AI project I brought the whole team together and was responsible for data acquisition. I worked with Marcin before at the same financial institution – as an intern I asked him a great many questions. I like proving that the impossible is possible after all. In my free time I photograph and paint landscapes and I am into maps and strategy games.",
       tags: [
         "Data engineering",
@@ -379,7 +380,7 @@ export const EN: Dict = {
     },
     {
       name: "Marcin Derewońko",
-      role: "Geoinformatics & AI Specialist · Co-Founder",
+      role: "Geoinformatics & AI Specialist",
       bio: "I am a graduate of Marine Geography at the Faculty of Earth Sciences, University of Szczecin; of Geoinformation at the Faculty of Geographical and Geological Sciences, Adam Mickiewicz University in Poznań; and of Artificial Intelligence in Corporate Finance and Controlling at Kozminski University. For 12 years I have worked as a functional consultant for ERP-class systems. After hours I build systems that detect anomalies in financial and satellite data using machine learning. Creating geovisualizations is another great passion of mine. I have been developing my artificial intelligence skills for 4 years. I believe the future belongs to domain experts who can use AI effectively as a tool in their everyday work. Outside work I am into strength training, board games, Magic: The Gathering and gardening.",
       tags: [
         "Geoinformatics",
@@ -392,6 +393,22 @@ export const EN: Dict = {
       photo: "assets/design-system/team/marcin-derewonko.jpg",
     },
   ],
+
+  // Open Source Section
+  openSourceKicker: "OPEN SOURCE",
+  openSourceTitle: "Explore our open-source code on GitHub",
+  openSourceLead:
+    "KMD Labs builds in the open. Browse the source code of our interactive 3D globes, Earth observation pipelines and scientific simulations, see how they work under the hood, and contribute.",
+  openSourcePoints: [
+    "Angular, Three.js, MapLibre GL and D3 geovisualization source code",
+    "Reproducible data pipelines for NOAA, Copernicus and OpenStreetMap data",
+    "A shared design system powering every KMD Labs application",
+  ],
+  openSourceReposLabel: "FEATURED REPOSITORIES",
+  openSourceCta: "Browse kmd-labs on GitHub",
+  openSourceCtaAria: "Open the kmd-labs organization on GitHub (opens in a new tab)",
+  openSourceNote:
+    "Issues, pull requests and stars are welcome. Found a bug or have an idea? Open an issue in the relevant repository.",
 
   // Contact Section
   contactKicker: "CONTACT",

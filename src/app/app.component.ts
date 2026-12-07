@@ -112,6 +112,7 @@ export class AppComponent implements AfterViewInit, OnDestroy {
       { value: 'portfolio', label: t.navPortfolio },
       { value: 'specialities', label: t.navSpecialities },
       { value: 'team', label: t.navTeam },
+      { value: 'open-source', label: t.navOpenSource },
       { value: 'contact', label: t.navContact, cta: true, variant: 'cta' }
     ];
   });
@@ -181,6 +182,20 @@ export class AppComponent implements AfterViewInit, OnDestroy {
     const start = new Date(end.getTime() - 24 * 60 * 60 * 1000);
     return [start, end];
   });
+
+  readonly githubOrgUrl = 'https://github.com/kmd-labs';
+
+  /** Public repositories surfaced in the Open Source section, derived from the project catalogue. */
+  readonly openSourceRepos = computed(() =>
+    this.i18n
+      .t()
+      .projects.filter((p) => !!p.repoUrl)
+      .map((p) => ({
+        url: p.repoUrl as string,
+        name: (p.repoUrl as string).split('/').pop() as string,
+        title: p.title,
+      })),
+  );
 
   // Lucide Icons
   readonly compassIcon = Compass;

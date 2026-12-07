@@ -171,11 +171,8 @@ export interface Dict {
   openSourceKicker: string;
   openSourceTitle: string;
   openSourceLead: string;
-  openSourcePoints: string[];
-  openSourceReposLabel: string;
   openSourceCta: string;
   openSourceCtaAria: string;
-  openSourceNote: string;
 
   // Contact Section
   contactKicker: string;

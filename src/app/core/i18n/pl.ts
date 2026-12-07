@@ -85,7 +85,7 @@ export const PL: Dict = {
   portfolioTitle: "Kluczowe Aplikacje Interaktywne",
   portfolioLead:
     "Naukowe geowizualizacje, systemy przetwarzania danych z obserwacji Ziemi i symulacje przestrzenne oparte na referencyjnych danych satelitarnych, oceanograficznych i wysokościowych.",
-  launchApp: "Uruchom Wizualizację",
+  launchApp: "Uruchom",
   viewRepository: "GitHub",
   portfolioPrevAria: "Poprzedni projekt",
   portfolioNextAria: "Następny projekt",
@@ -384,20 +384,12 @@ export const PL: Dict = {
   ],
 
   // Open Source Section
-  openSourceKicker: "OPEN SOURCE",
-  openSourceTitle: "Poznaj nasz otwarty kod na GitHubie",
+  openSourceKicker: "OTWARTY KOD",
+  openSourceTitle: "Zobacz, jak powstają nasze wizualizacje",
   openSourceLead:
-    "KMD Labs tworzy w otwarty sposób. Przeglądaj kod źródłowy naszych interaktywnych globusów 3D, potoków danych satelitarnych i symulacji naukowych, zobacz, jak działają od środka, i dołącz do ich rozwoju.",
-  openSourcePoints: [
-    "Kod geowizualizacji w Angular, Three.js, MapLibre GL i D3",
-    "Powtarzalne potoki przetwarzania danych NOAA, Copernicus i OpenStreetMap",
-    "Wspólny design system, na którym działają wszystkie aplikacje KMD Labs",
-  ],
-  openSourceReposLabel: "WYBRANE REPOZYTORIA",
-  openSourceCta: "Zobacz kmd-labs na GitHubie",
+    "Cały nasz publiczny kod znajdziesz na GitHubie. Zajrzyj pod maskę, ucz się na realnych projektach i śmiało z niego korzystaj.",
+  openSourceCta: "Zobacz na GitHubie",
   openSourceCtaAria: "Otwórz organizację kmd-labs na GitHubie (w nowej karcie)",
-  openSourceNote:
-    "Zgłoszenia, pull requesty i gwiazdki są mile widziane. Znalazłeś błąd lub masz pomysł? Otwórz issue w odpowiednim repozytorium.",
 
   // Contact Section
   contactKicker: "KONTAKT",

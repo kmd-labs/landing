@@ -46,6 +46,9 @@
       <button type="button" class="nav-link" data-track="nav/team" (click)="scrollToSection('team')">
         {{ t.navTeam }}
       </button>
+      <button type="button" class="nav-link" data-track="nav/open-source" (click)="scrollToSection('open-source')">
+        {{ t.navOpenSource }}
+      </button>
       <button type="button" class="nav-link nav-link--cta" data-track="nav/contact" (click)="scrollToSection('contact')">
         {{ t.navContact }}
       </button>
@@ -555,7 +558,61 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
-    <!-- 5. CONTACT SECTION: Direct Mail Form to hello@kmd-labs.org                -->
+    <!-- 5. OPEN SOURCE: Code repositories on GitHub (SEO / GEO crawlable links) -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <section class="section open-source-section" id="open-source" aria-labelledby="open-source-title">
+      <div class="section__container">
+        <div class="section__header">
+          <span class="section-kicker">{{ t.openSourceKicker }}</span>
+          <h2 class="section__title" id="open-source-title">{{ t.openSourceTitle }}</h2>
+          <p class="section__lead">{{ t.openSourceLead }}</p>
+        </div>
+
+        <article class="open-source-card glass-panel">
+          <ul class="open-source-card__points">
+            <li *ngFor="let pt of t.openSourcePoints">
+              <span class="bullet" aria-hidden="true">▹</span>
+              <span>{{ pt }}</span>
+            </li>
+          </ul>
+
+          <div class="open-source-card__repos">
+            <span class="open-source-card__repos-label font-mono">{{ t.openSourceReposLabel }}</span>
+            <ul class="open-source-card__repo-list">
+              <li *ngFor="let repo of openSourceRepos()">
+                <a
+                  class="repo-pill font-mono"
+                  [href]="repo.url"
+                  target="_blank"
+                  rel="noopener"
+                  [attr.title]="repo.title"
+                  [attr.data-track]="'open-source-repo/' + repo.name">
+                  <lucide-icon [img]="githubIcon" [size]="13" aria-hidden="true"></lucide-icon>
+                  <span>kmd-labs/{{ repo.name }}</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="open-source-card__cta">
+            <a
+              class="open-source-cta-btn"
+              [href]="githubOrgUrl"
+              target="_blank"
+              rel="noopener me"
+              [attr.aria-label]="t.openSourceCtaAria"
+              data-track="open-source-org">
+              <lucide-icon [img]="githubIcon" [size]="16" aria-hidden="true"></lucide-icon>
+              <span>{{ t.openSourceCta }}</span>
+            </a>
+            <p class="open-source-card__note">{{ t.openSourceNote }}</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- 6. CONTACT SECTION: Direct Mail Form to hello@kmd-labs.org                -->
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
     <section class="section contact-section" id="contact">
       <div class="section__container">
@@ -583,7 +640,7 @@
   </main>
 
   <!-- ═══════════════════════════════════════════════════════════════════════ -->
-  <!-- 6. SITE FOOTER: 3-Column Balanced Layout                                -->
+  <!-- 7. SITE FOOTER: 3-Column Balanced Layout                                -->
   <!-- ═══════════════════════════════════════════════════════════════════════ -->
   <footer class="footer">
     <div class="footer__container">

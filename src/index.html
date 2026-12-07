@@ -21,7 +21,7 @@
     })();
   </script>
   <meta name="description" content="KMD Labs builds interactive scientific geovisualizations, satellite Earth observation pipelines (Sentinel-1 SAR, Sentinel-2), oceanographic and hydrological models (ENSO, Gulf Stream, Baltic drainage basin, postglacial rebound), and DEM-based spatial simulations.">
-  <meta name="keywords" content="geovisualization, Earth observation, GIS, oceanography, climatology, ENSO, El Niño, Gulf Stream, AMOC, Baltic Sea, drainage basin, river catchments, hydrology, Glacial Isostatic Adjustment, paleogeography, Sentinel-1 SAR, remote sensing, cliodynamics, WebGL, KMD Labs">
+  <meta name="keywords" content="geovisualization, Earth observation, GIS, oceanography, climatology, ENSO, El Niño, Gulf Stream, AMOC, Baltic Sea, drainage basin, river catchments, hydrology, Glacial Isostatic Adjustment, paleogeography, Sentinel-1 SAR, remote sensing, cliodynamics, WebGL, open source, GitHub, KMD Labs">
   <meta property="og:title" content="KMD Labs · Geospatial R&amp;D, Earth Observation &amp; Scientific Geovisualization">
   <meta property="og:description" content="Interactive 3D oceanographic models, Copernicus SAR leak detection pipelines, postglacial DEM reconstructions, and computational history simulations.">
   <meta property="og:type" content="website">
@@ -36,6 +36,111 @@
   <meta name="twitter:title" content="KMD Labs · Geospatial R&amp;D, Earth Observation &amp; Scientific Geovisualization">
   <meta name="twitter:description" content="Interactive 3D oceanographic models, Copernicus SAR leak detection pipelines, postglacial DEM reconstructions, and computational history simulations.">
   <meta name="twitter:image" content="https://kmd-labs.org/assets/design-system/og-image.png">
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://kmd-labs.org/#organization",
+        "name": "KMD Labs",
+        "url": "https://kmd-labs.org/",
+        "logo": "https://kmd-labs.org/assets/design-system/logo/kmd-black-orange.svg",
+        "email": "hello@kmd-labs.org",
+        "sameAs": [
+          "https://github.com/kmd-labs",
+          "https://www.linkedin.com/company/kmd-lab"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://kmd-labs.org/#open-source",
+        "name": "KMD Labs open-source repositories",
+        "url": "https://kmd-labs.org/#open-source",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "El Niño · Southern Oscillation (ENSO)",
+              "codeRepository": "https://github.com/kmd-labs/el-nino",
+              "url": "https://kmd-labs.github.io/el-nino/",
+              "author": {
+                "@id": "https://kmd-labs.org/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Baltic Sea Drainage Basin (Watershed)",
+              "codeRepository": "https://github.com/kmd-labs/watershed",
+              "url": "https://kmd-labs.github.io/watershed/",
+              "author": {
+                "@id": "https://kmd-labs.org/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "wroVIS · Interactive 3D Map of Wrocław",
+              "codeRepository": "https://github.com/kmd-labs/wroVIS",
+              "url": "https://kmd-labs.github.io/wroVIS/",
+              "author": {
+                "@id": "https://kmd-labs.org/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Baltic Postglacial Reconstruction",
+              "codeRepository": "https://github.com/kmd-labs/baltic",
+              "url": "https://kmd-labs.github.io/baltic/",
+              "author": {
+                "@id": "https://kmd-labs.org/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Golfstrom · North Atlantic Heat Engine",
+              "codeRepository": "https://github.com/kmd-labs/golfstrom",
+              "url": "https://kmd-labs.github.io/golfstrom/",
+              "author": {
+                "@id": "https://kmd-labs.org/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Polis · Archaic Hellas Geosimulation (600 BC)",
+              "codeRepository": "https://github.com/kmd-labs/polis-io",
+              "url": "https://kmd-labs.github.io/polis-io/",
+              "author": {
+                "@id": "https://kmd-labs.org/#organization"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" href="favicon.ico">
   <script>

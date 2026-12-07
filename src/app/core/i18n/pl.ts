@@ -21,6 +21,7 @@ export const PL: Dict = {
   navSpecialities: "Specjalizacje",
   navTeam: "Zespół",
   navContact: "Kontakt",
+  navOpenSource: "Open Source",
   menuOpenAria: "Otwórz menu nawigacji",
   menuCloseAria: "Zamknij menu nawigacji",
 
@@ -338,7 +339,7 @@ export const PL: Dict = {
   founders: [
     {
       name: "Adrian Kulik",
-      role: "Fullstack & AI Engineer · Współzałożyciel",
+      role: "Fullstack & AI Engineer",
       bio: "Z wykształcenia magister inżynier środowiska, z wyboru AI Engineer. Moja przygoda z kodem zaczęła się w 2019 roku od three.js i sztuki generatywnej, co zaowocowało tworzeniem autorskich rozwiązań w AR (rzeczywistości rozszerzonej). Dziś skupiam się na sztucznej inteligencji i uczeniu maszynowym, łącząc technologię z realnym rozwiązywaniem problemów, czego dowodem jest zwycięstwo w 11. edycji hackathonu CASSINI. Poza kodowaniem działam w open source, gram, tworzę muzykę i fotografuję.",
       tags: [
         "Programowanie fullstack",
@@ -354,7 +355,7 @@ export const PL: Dict = {
     },
     {
       name: "Leszek Michalak",
-      role: "Lead Data Engineer · Współzałożyciel",
+      role: "Lead Data Engineer",
       bio: "Magister Administracji Uniwersytetu Wrocławskiego. Zawodowo pracuję jako Data Engineer w dużej firmie z branży FMCG. Oprócz zarządzania bazami danych specjalizuję się w wykrywaniu anomalii, kontroli jakości danych i automatyzacji procesów. W projekcie Viadrus AI zebrałem cały zespół i odpowiadałem za pozyskanie danych. Z Marcinem pracowałem wcześniej w tej samej instytucji finansowej – jako stażysta zadawałem mu bardzo dużo pytań. Lubię udowadniać, że niemożliwe jednak jest możliwe. W wolnym czasie fotografuję i maluję krajobrazy, interesuję się mapami i grami strategicznymi.",
       tags: [
         "Inżynieria danych",
@@ -368,7 +369,7 @@ export const PL: Dict = {
     },
     {
       name: "Marcin Derewońko",
-      role: "Specjalista ds. Geoinformatyki i AI · Współzałożyciel",
+      role: "Specjalista ds. Geoinformatyki i AI",
       bio: "Jestem absolwentem Geografii Morza na Wydziale Nauk o Ziemi Uniwersytetu Szczecińskiego, Geoinformacji na Wydziale Nauk Geograficznych i Geologicznych Uniwersytetu im. Adama Mickiewicza w Poznaniu oraz Sztucznej Inteligencji w Finansach i Controllingu Przedsiębiorstw na Akademii Leona Koźmińskiego. Od 12 lat pracuję jako konsultant funkcjonalny systemów klasy ERP. Po godzinach tworzę systemy do detekcji anomalii w danych finansowych i satelitarnych przy użyciu uczenia maszynowego. Moją wielką pasją jest również tworzenie geowizualizacji. Swoje umiejętności w zakresie sztucznej inteligencji rozwijam od 4 lat. Wierzę, że przyszłość należy do ekspertów domenowych, którzy potrafią skutecznie wykorzystywać AI jako narzędzie w swojej codziennej pracy. Prywatnie pasjonuję się treningiem siłowym, grami planszowymi, Magic: The Gathering oraz ogrodnictwem.",
       tags: [
         "Geoinformatyka",
@@ -381,6 +382,22 @@ export const PL: Dict = {
       photo: "assets/design-system/team/marcin-derewonko.jpg",
     },
   ],
+
+  // Open Source Section
+  openSourceKicker: "OPEN SOURCE",
+  openSourceTitle: "Poznaj nasz otwarty kod na GitHubie",
+  openSourceLead:
+    "KMD Labs tworzy w otwarty sposób. Przeglądaj kod źródłowy naszych interaktywnych globusów 3D, potoków danych satelitarnych i symulacji naukowych, zobacz, jak działają od środka, i dołącz do ich rozwoju.",
+  openSourcePoints: [
+    "Kod geowizualizacji w Angular, Three.js, MapLibre GL i D3",
+    "Powtarzalne potoki przetwarzania danych NOAA, Copernicus i OpenStreetMap",
+    "Wspólny design system, na którym działają wszystkie aplikacje KMD Labs",
+  ],
+  openSourceReposLabel: "WYBRANE REPOZYTORIA",
+  openSourceCta: "Zobacz kmd-labs na GitHubie",
+  openSourceCtaAria: "Otwórz organizację kmd-labs na GitHubie (w nowej karcie)",
+  openSourceNote:
+    "Zgłoszenia, pull requesty i gwiazdki są mile widziane. Znalazłeś błąd lub masz pomysł? Otwórz issue w odpowiednim repozytorium.",
 
   // Contact Section
   contactKicker: "KONTAKT",

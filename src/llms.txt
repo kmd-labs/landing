@@ -15,6 +15,14 @@ KMD Labs is a scientific engineering and geovisualization studio that designs im
 - [Viadrus AI (CASSINI EU Winner)](https://kmd-labs.org/viadrusai/): Copernicus Sentinel-1 SAR interferometry & Sentinel-2 optical anomaly detection pipeline for early water network leak localization. [GitHub Repository](https://github.com/kmd-labs/viadrusai)
 - [Polis · Archaic Hellas Geosimulation (600 BC)](https://kmd-labs.org/polis-io/): DEM-based agentic city-state simulation of Aegean trade networks, maritime cabotage, and political geography. [GitHub Repository](https://github.com/kmd-labs/polis-io)
 
+## Open Source
+
+KMD Labs publishes the source code of its geovisualizations on GitHub. Browse all repositories at [github.com/kmd-labs](https://github.com/kmd-labs) or see the "Open Source" section of [kmd-labs.org](https://kmd-labs.org/#open-source).
+
+- [kmd-labs on GitHub](https://github.com/kmd-labs): organization profile with every public repository (Angular, Three.js, MapLibre GL and D3 geovisualizations, NOAA / Copernicus / OpenStreetMap data pipelines).
+- [kmd-labs/design-system](https://github.com/kmd-labs/design-system): shared design system (SCSS tokens, Angular UI components, services) used by every KMD Labs application.
+- [kmd-labs/landing](https://github.com/kmd-labs/landing): source code of the kmd-labs.org website.
+
 ## Contact & Team
 
 - Website: [https://kmd-labs.org/](https://kmd-labs.org/)

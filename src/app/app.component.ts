@@ -32,6 +32,7 @@ import {
 } from 'lucide-angular';
 import {
   ButtonComponent,
+  LinkButtonComponent,
   BadgeComponent,
   DropdownComponent,
   DropdownOption,
@@ -64,6 +65,7 @@ import {
     CommonModule,
     LucideAngularModule,
     ButtonComponent,
+    LinkButtonComponent,
     BadgeComponent,
     DropdownComponent,
     PopupComponent,

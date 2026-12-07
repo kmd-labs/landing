@@ -209,43 +209,42 @@
 
             <div class="portfolio-card__footer">
               <div class="portfolio-card__footer-links" *ngIf="proj.repoUrl || proj.secondaryUrl">
-                <app-button
+                <a
                   *ngIf="proj.repoUrl"
-                  variant="default"
-                  extraClass="portfolio-link-btn portfolio-link-btn--secondary"
+                  app-button
+                  class="portfolio-link-btn portfolio-link-btn--secondary"
                   [href]="proj.repoUrl"
                   target="_blank"
                   rel="noopener noreferrer"
-                  [ariaLabel]="t.viewRepository + ': ' + proj.title"
+                  [attr.aria-label]="t.viewRepository + ': ' + proj.title"
                   [attr.data-track]="'project-repo/' + proj.id">
                   <lucide-icon [img]="githubIcon" [size]="14"></lucide-icon>
                   <span>{{ t.viewRepository }}</span>
-                </app-button>
-                <app-button
+                </a>
+                <a
                   *ngIf="proj.secondaryUrl"
-                  variant="default"
-                  extraClass="portfolio-link-btn portfolio-link-btn--secondary"
+                  app-button
+                  class="portfolio-link-btn portfolio-link-btn--secondary"
                   [href]="proj.secondaryUrl"
                   target="_blank"
                   rel="noopener noreferrer"
-                  [ariaLabel]="proj.secondaryLabel + ': ' + proj.title"
+                  [attr.aria-label]="proj.secondaryLabel + ': ' + proj.title"
                   [attr.data-track]="'project-secondary/' + proj.id">
                   <lucide-icon [img]="externalLinkIcon" [size]="14"></lucide-icon>
                   <span>{{ proj.secondaryLabel }}</span>
-                </app-button>
+                </a>
               </div>
 
-              <app-button
-                class="portfolio-link-primary"
-                variant="default"
-                extraClass="portfolio-link-btn portfolio-link-btn--primary"
+              <a
+                app-button
+                class="portfolio-link-btn portfolio-link-btn--primary"
                 [href]="proj.url"
                 target="_blank"
                 rel="noopener noreferrer"
                 [attr.data-track]="'project-launch/' + proj.id">
                 <span>{{ t.launchApp }}</span>
                 <lucide-icon [img]="arrowUpRightIcon" [size]="15"></lucide-icon>
-              </app-button>
+              </a>
             </div>
           </article>
         </div>
@@ -319,43 +318,42 @@
 
               <div class="portfolio-card__footer">
                 <div class="portfolio-card__footer-links" *ngIf="proj.repoUrl || proj.secondaryUrl">
-                  <app-button
+                  <a
                     *ngIf="proj.repoUrl"
-                    variant="default"
-                    extraClass="portfolio-link-btn portfolio-link-btn--secondary"
+                    app-button
+                    class="portfolio-link-btn portfolio-link-btn--secondary"
                     [href]="proj.repoUrl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    [ariaLabel]="t.viewRepository + ': ' + proj.title"
+                    [attr.aria-label]="t.viewRepository + ': ' + proj.title"
                     [attr.data-track]="'project-repo/' + proj.id">
                     <lucide-icon [img]="githubIcon" [size]="14"></lucide-icon>
                     <span>{{ t.viewRepository }}</span>
-                  </app-button>
-                  <app-button
+                  </a>
+                  <a
                     *ngIf="proj.secondaryUrl"
-                    variant="default"
-                    extraClass="portfolio-link-btn portfolio-link-btn--secondary"
+                    app-button
+                    class="portfolio-link-btn portfolio-link-btn--secondary"
                     [href]="proj.secondaryUrl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    [ariaLabel]="proj.secondaryLabel + ': ' + proj.title"
+                    [attr.aria-label]="proj.secondaryLabel + ': ' + proj.title"
                     [attr.data-track]="'project-secondary/' + proj.id">
                     <lucide-icon [img]="externalLinkIcon" [size]="14"></lucide-icon>
                     <span>{{ proj.secondaryLabel }}</span>
-                  </app-button>
+                  </a>
                 </div>
 
-                <app-button
-                  class="portfolio-link-primary"
-                  variant="default"
-                  extraClass="portfolio-link-btn portfolio-link-btn--primary"
+                <a
+                  app-button
+                  class="portfolio-link-btn portfolio-link-btn--primary"
                   [href]="proj.url"
                   target="_blank"
                   rel="noopener noreferrer"
                   [attr.data-track]="'project-launch/' + proj.id">
                   <span>{{ t.launchApp }}</span>
                   <lucide-icon [img]="arrowUpRightIcon" [size]="15"></lucide-icon>
-                </app-button>
+                </a>
               </div>
             </article>
           </ng-template>
@@ -379,19 +377,19 @@
             <p class="open-source-banner__lead">{{ t.openSourceLead }}</p>
           </div>
 
-          <app-button
-            class="open-source-banner__cta"
-            variant="primary"
-            extraClass="open-source-cta-btn"
+          <a
+            app-button
+            variant="cta"
+            class="open-source-cta-btn"
             [href]="githubOrgUrl"
             target="_blank"
             rel="noopener me"
-            [ariaLabel]="t.openSourceCtaAria"
+            [attr.aria-label]="t.openSourceCtaAria"
             data-track="open-source-org">
             <lucide-icon [img]="githubIcon" [size]="15" aria-hidden="true"></lucide-icon>
             <span>{{ t.openSourceCta }}</span>
             <lucide-icon [img]="arrowUpRightIcon" [size]="14" aria-hidden="true"></lucide-icon>
-          </app-button>
+          </a>
         </article>
       </div>
     </section>
@@ -611,17 +609,17 @@
 
         <div class="contact-card glass-panel">
           <div class="contact-cta-wrap">
-            <app-button
-              class="contact-cta-btn-host"
-              variant="primary"
+            <a
+              app-button
+              variant="cta"
               size="lg"
-              extraClass="contact-submit-btn"
+              class="contact-submit-btn"
               [href]="mailtoUrl()"
-              ariaLabel="Send email to hello@kmd-labs.org"
+              aria-label="Send email to hello@kmd-labs.org"
               data-track="contact-email">
               <lucide-icon [img]="mailIcon" [size]="16" aria-hidden="true"></lucide-icon>
               <span>{{ t.contactSubmitBtn }}</span>
-            </app-button>
+            </a>
             <p class="contact-note">{{ t.contactClientNote }}</p>
           </div>
         </div>

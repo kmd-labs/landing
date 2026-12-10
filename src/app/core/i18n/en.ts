@@ -87,7 +87,7 @@ export const EN: Dict = {
   portfolioTitle: "Flagship Interactive Applications",
   portfolioLead:
     "Scientific geovisualizations, Earth observation pipelines, and spatial simulations built on authoritative satellite, oceanographic, and topographic datasets.",
-  launchApp: "Launch Visualization",
+  launchApp: "Launch",
   viewRepository: "GitHub",
   portfolioPrevAria: "Previous project",
   portfolioNextAria: "Next project",
@@ -395,20 +395,12 @@ export const EN: Dict = {
   ],
 
   // Open Source Section
-  openSourceKicker: "OPEN SOURCE",
-  openSourceTitle: "Explore our open-source code on GitHub",
+  openSourceKicker: "FREE & OPEN SOURCE",
+  openSourceTitle: "See how our visualizations are built",
   openSourceLead:
-    "KMD Labs builds in the open. Browse the source code of our interactive 3D globes, Earth observation pipelines and scientific simulations, see how they work under the hood, and contribute.",
-  openSourcePoints: [
-    "Angular, Three.js, MapLibre GL and D3 geovisualization source code",
-    "Reproducible data pipelines for NOAA, Copernicus and OpenStreetMap data",
-    "A shared design system powering every KMD Labs application",
-  ],
-  openSourceReposLabel: "FEATURED REPOSITORIES",
-  openSourceCta: "Browse kmd-labs on GitHub",
+    "All our public code lives on GitHub. Dive under the hood, learn from real projects, and reuse our patterns freely.",
+  openSourceCta: "Explore on GitHub",
   openSourceCtaAria: "Open the kmd-labs organization on GitHub (opens in a new tab)",
-  openSourceNote:
-    "Issues, pull requests and stars are welcome. Found a bug or have an idea? Open an issue in the relevant repository.",
 
   // Contact Section
   contactKicker: "CONTACT",

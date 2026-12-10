@@ -40,14 +40,14 @@
       <button type="button" class="nav-link" data-track="nav/portfolio" (click)="scrollToSection('portfolio')">
         {{ t.navPortfolio }}
       </button>
+      <button type="button" class="nav-link" data-track="nav/open-source" (click)="scrollToSection('open-source')">
+        {{ t.navOpenSource }}
+      </button>
       <button type="button" class="nav-link" data-track="nav/specialities" (click)="scrollToSection('specialities')">
         {{ t.navSpecialities }}
       </button>
       <button type="button" class="nav-link" data-track="nav/team" (click)="scrollToSection('team')">
         {{ t.navTeam }}
-      </button>
-      <button type="button" class="nav-link" data-track="nav/open-source" (click)="scrollToSection('open-source')">
-        {{ t.navOpenSource }}
       </button>
       <button type="button" class="nav-link nav-link--cta" data-track="nav/contact" (click)="scrollToSection('contact')">
         {{ t.navContact }}
@@ -211,10 +211,11 @@
               <div class="portfolio-card__footer-links" *ngIf="proj.repoUrl || proj.secondaryUrl">
                 <a
                   *ngIf="proj.repoUrl"
+                  app-button
+                  class="portfolio-link-btn portfolio-link-btn--secondary"
                   [href]="proj.repoUrl"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="portfolio-link-btn portfolio-link-btn--secondary"
                   [attr.aria-label]="t.viewRepository + ': ' + proj.title"
                   [attr.data-track]="'project-repo/' + proj.id">
                   <lucide-icon [img]="githubIcon" [size]="14"></lucide-icon>
@@ -222,10 +223,11 @@
                 </a>
                 <a
                   *ngIf="proj.secondaryUrl"
+                  app-button
+                  class="portfolio-link-btn portfolio-link-btn--secondary"
                   [href]="proj.secondaryUrl"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="portfolio-link-btn portfolio-link-btn--secondary"
                   [attr.aria-label]="proj.secondaryLabel + ': ' + proj.title"
                   [attr.data-track]="'project-secondary/' + proj.id">
                   <lucide-icon [img]="externalLinkIcon" [size]="14"></lucide-icon>
@@ -234,10 +236,11 @@
               </div>
 
               <a
+                app-button
+                class="portfolio-link-btn portfolio-link-btn--primary"
                 [href]="proj.url"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="portfolio-link-btn portfolio-link-btn--primary"
                 [attr.data-track]="'project-launch/' + proj.id">
                 <span>{{ t.launchApp }}</span>
                 <lucide-icon [img]="arrowUpRightIcon" [size]="15"></lucide-icon>
@@ -317,10 +320,11 @@
                 <div class="portfolio-card__footer-links" *ngIf="proj.repoUrl || proj.secondaryUrl">
                   <a
                     *ngIf="proj.repoUrl"
+                    app-button
+                    class="portfolio-link-btn portfolio-link-btn--secondary"
                     [href]="proj.repoUrl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="portfolio-link-btn portfolio-link-btn--secondary"
                     [attr.aria-label]="t.viewRepository + ': ' + proj.title"
                     [attr.data-track]="'project-repo/' + proj.id">
                     <lucide-icon [img]="githubIcon" [size]="14"></lucide-icon>
@@ -328,10 +332,11 @@
                   </a>
                   <a
                     *ngIf="proj.secondaryUrl"
+                    app-button
+                    class="portfolio-link-btn portfolio-link-btn--secondary"
                     [href]="proj.secondaryUrl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="portfolio-link-btn portfolio-link-btn--secondary"
                     [attr.aria-label]="proj.secondaryLabel + ': ' + proj.title"
                     [attr.data-track]="'project-secondary/' + proj.id">
                     <lucide-icon [img]="externalLinkIcon" [size]="14"></lucide-icon>
@@ -340,10 +345,11 @@
                 </div>
 
                 <a
+                  app-button
+                  class="portfolio-link-btn portfolio-link-btn--primary"
                   [href]="proj.url"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="portfolio-link-btn portfolio-link-btn--primary"
                   [attr.data-track]="'project-launch/' + proj.id">
                   <span>{{ t.launchApp }}</span>
                   <lucide-icon [img]="arrowUpRightIcon" [size]="15"></lucide-icon>
@@ -352,6 +358,39 @@
             </article>
           </ng-template>
         </app-carousel>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- 2b. OPEN SOURCE: Compact GitHub callout underneath Portfolio            -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <section class="open-source-section" id="open-source" aria-labelledby="open-source-title">
+      <div class="section__container">
+        <article class="open-source-banner glass-panel">
+          <div class="open-source-banner__icon" aria-hidden="true">
+            <lucide-icon [img]="githubIcon" [size]="22"></lucide-icon>
+          </div>
+
+          <div class="open-source-banner__body">
+            <span class="section-kicker">{{ t.openSourceKicker }}</span>
+            <h2 class="open-source-banner__title" id="open-source-title">{{ t.openSourceTitle }}</h2>
+            <p class="open-source-banner__lead">{{ t.openSourceLead }}</p>
+          </div>
+
+          <a
+            app-button
+            variant="cta"
+            class="open-source-cta-btn"
+            [href]="githubOrgUrl"
+            target="_blank"
+            rel="noopener me"
+            [attr.aria-label]="t.openSourceCtaAria"
+            data-track="open-source-org">
+            <lucide-icon [img]="githubIcon" [size]="15" aria-hidden="true"></lucide-icon>
+            <span>{{ t.openSourceCta }}</span>
+            <lucide-icon [img]="arrowUpRightIcon" [size]="14" aria-hidden="true"></lucide-icon>
+          </a>
+        </article>
       </div>
     </section>
 
@@ -558,61 +597,7 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
-    <!-- 5. OPEN SOURCE: Code repositories on GitHub (SEO / GEO crawlable links) -->
-    <!-- ═══════════════════════════════════════════════════════════════════════ -->
-    <section class="section open-source-section" id="open-source" aria-labelledby="open-source-title">
-      <div class="section__container">
-        <div class="section__header">
-          <span class="section-kicker">{{ t.openSourceKicker }}</span>
-          <h2 class="section__title" id="open-source-title">{{ t.openSourceTitle }}</h2>
-          <p class="section__lead">{{ t.openSourceLead }}</p>
-        </div>
-
-        <article class="open-source-card glass-panel">
-          <ul class="open-source-card__points">
-            <li *ngFor="let pt of t.openSourcePoints">
-              <span class="bullet" aria-hidden="true">▹</span>
-              <span>{{ pt }}</span>
-            </li>
-          </ul>
-
-          <div class="open-source-card__repos">
-            <span class="open-source-card__repos-label font-mono">{{ t.openSourceReposLabel }}</span>
-            <ul class="open-source-card__repo-list">
-              <li *ngFor="let repo of openSourceRepos()">
-                <a
-                  class="repo-pill font-mono"
-                  [href]="repo.url"
-                  target="_blank"
-                  rel="noopener"
-                  [attr.title]="repo.title"
-                  [attr.data-track]="'open-source-repo/' + repo.name">
-                  <lucide-icon [img]="githubIcon" [size]="13" aria-hidden="true"></lucide-icon>
-                  <span>kmd-labs/{{ repo.name }}</span>
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div class="open-source-card__cta">
-            <a
-              class="open-source-cta-btn"
-              [href]="githubOrgUrl"
-              target="_blank"
-              rel="noopener me"
-              [attr.aria-label]="t.openSourceCtaAria"
-              data-track="open-source-org">
-              <lucide-icon [img]="githubIcon" [size]="16" aria-hidden="true"></lucide-icon>
-              <span>{{ t.openSourceCta }}</span>
-            </a>
-            <p class="open-source-card__note">{{ t.openSourceNote }}</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════════════════════════ -->
-    <!-- 6. CONTACT SECTION: Direct Mail Form to hello@kmd-labs.org                -->
+    <!-- 5. CONTACT SECTION: Direct Mail Form to hello@kmd-labs.org              -->
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
     <section class="section contact-section" id="contact">
       <div class="section__container">
@@ -625,8 +610,11 @@
         <div class="contact-card glass-panel">
           <div class="contact-cta-wrap">
             <a
-              [href]="mailtoUrl()"
+              app-button
+              variant="cta"
+              size="lg"
               class="contact-submit-btn"
+              [href]="mailtoUrl()"
               aria-label="Send email to hello@kmd-labs.org"
               data-track="contact-email">
               <lucide-icon [img]="mailIcon" [size]="16" aria-hidden="true"></lucide-icon>

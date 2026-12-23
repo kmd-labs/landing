@@ -1,0 +1,14 @@
+{
+  "name": "kmd-christmas-tree",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node render.mjs --serve",
+    "render": "node render.mjs --preset linkedin",
+    "render:hd": "node render.mjs --preset hd"
+  },
+  "devDependencies": {
+    "gifski": "1.7.1",
+    "playwright": "1.63.0"
+  }
+}
